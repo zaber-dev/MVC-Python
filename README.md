@@ -2,6 +2,17 @@
 
 Welcome to the **Flask MVC Structure with Discord Integration**! This project is primarily a **Flask-based web application** following the MVC (Model-View-Controller) structure, with the added feature of integrating a **Discord bot** using **Disnake**. This setup allows you to build a web app while also having a Discord bot running in parallel, enabling additional functionality. The structure is flexible, allowing you to expand it for more parallel tasks, or easily adjust it to run a single task as needed.
 
+## 🚨 This is an Archived Project
+
+This project has been archived and is no longer maintained.
+It represents an older version of the application.
+
+✅ **New Version Available**
+
+A new and improved version of this project is available here:
+**👉 [Zeython](https://github.com/zaber-dev/Zeython)**
+
+We recommend using the new version for the latest features, updates, and improvements.
 
 
 ## Project Structure
